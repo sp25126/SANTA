@@ -5,6 +5,7 @@ human-like pacing, and dry-run protection.
 
 from datetime import datetime, timezone
 from email.message import EmailMessage
+from pathlib import Path
 import json
 import os
 import random
@@ -81,6 +82,9 @@ def send_drafts(drafts: List[Dict], max_send: int = DAILY_EMAIL_LIMIT, dry_run: 
             msg["Subject"] = d["subject"]
             msg["Reply-To"] = smtp_email
             msg.set_content(d["body"])
+            if d.get("attach_path") and Path(d["attach_path"]).exists():
+                p = Path(d["attach_path"])
+                msg.add_attachment(p.read_bytes(), maintype="application", subtype="pdf", filename=p.name)
 
             server.send_message(msg)
             sent_count += 1
