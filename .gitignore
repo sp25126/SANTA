@@ -41,3 +41,7 @@ wellfound_jobs.csv
 WELLFOUND_SHORTLIST.md
 wf_fetch.log
 wf_details.json
+reach_results/
+multi_jobs.json
+multi_jobs.csv
+multi_fetch.log
