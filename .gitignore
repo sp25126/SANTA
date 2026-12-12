@@ -1,0 +1,24 @@
+# Secrets — never commit (repo is public)
+.env
+*cookies.txt
+proxies.txt
+
+# Personal data / generated pipeline outputs (people's emails)
+Connections.csv
+leads_qualified.*
+email_drafts.*
+email_drafts_preview.html
+indeed_*.json
+indeed_jobs_7d.csv
+excluded_log.json
+sent_log.json
+gradspro_jobs.json
+gradspro_jobs.csv
+SHORTLIST.md
+feed.html
+
+__pycache__/
+*.pyc
+
+# Personal documents (contain phone/email)
+Saumya_Patel_Resume (2).pdf
