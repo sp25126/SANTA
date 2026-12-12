@@ -13,6 +13,10 @@ indeed_jobs_7d.csv
 excluded_log.json
 sent_log.json
 gradspro_email_drafts.json
+remote_jobs.json
+remote_jobs.csv
+REMOTE_SHORTLIST.md
+remote_fetch.log
 gradspro_jobs.json
 gradspro_jobs.csv
 SHORTLIST.md
