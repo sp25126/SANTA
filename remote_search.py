@@ -7,7 +7,7 @@ sys.path.insert(0, '.')
 from gradspro_jobs import CardParser, cookie_header, score, SITE
 
 CUTOFF = "2026-11-12"  # 30 days before 2026-12-12
-APPLIED_IDS = {1119, 876, 1121, 904, 1008, 994, 1043, 1069}
+APPLIED_IDS = {1119, 876, 1121, 904, 1008, 994, 1043, 1069, 698, 747, 387, 257}
 QUERIES = ["Remote", "WFH", "Work From Home"]
 
 def fetch(params):
